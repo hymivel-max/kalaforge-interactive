@@ -40,3 +40,57 @@ footer,.site-footer{background:#040a15;border-top:1px solid #28476a}
 a:focus-visible,button:focus-visible{outline:2px solid #66d7ff;outline-offset:4px}
 @media(max-width:760px){.hero-home{background-position:58% center}.hero-home:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#050b18ed,#050b18a8 68%,#050b1844);z-index:-1}.hero h1{font-size:clamp(43px,12vw,76px)}}
 @media(prefers-reduced-motion:reduce){.brand img,.art-core,.art-core img{animation:none!important}*{scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+
+/* KALAFORGE 2.2 — complete component-level theme pass */
+:root{color-scheme:dark;--bg:#050b18;--panel:#0a1427;--panel2:#101e37;--line:rgba(125,190,255,.16);--muted:#9aacc7;--text:#f4f8ff;--orange:#48c7ff;--amber:#a78bfa;--violet:#7c6cff}
+body{color:var(--text);background-color:var(--bg)}
+.site-nav,.mobile-menu{background:rgba(4,10,23,.94);border-color:var(--line)}
+.mobile-menu a span,.mobile-menu a:hover,.nav-links a:hover{color:#61d4ff}
+.button-outline,.contact-form,.contact-channels a,.channel,.lab-card,.game-info,.spec-grid>div,.value-grid article,.timeline article,.legal-card,.press-card,.notice-panel,.lead-card,.swatch,.type-sample,.origin-badge,.error-panel{background:linear-gradient(145deg,#10213b,#091326);border:1px solid var(--line);border-radius:18px}
+.page-hero{background:radial-gradient(ellipse at 78% 18%,#173d6b66,transparent 38%),linear-gradient(135deg,#071329,#080e20 70%);border-bottom:1px solid var(--line)}
+.page-hero:after{background:linear-gradient(0deg,var(--bg),transparent 45%)}
+.page-hero h1 em,.game-info h2 em,.lab-note h2 em,.origin-layout h2 em,.values-section h2 em,.final-cta h2 em{background:linear-gradient(100deg,#57d8ff,#8d8aff 70%,#c5a5ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.game-feature{border-color:var(--line)}
+.game-visual{background:radial-gradient(circle at 50% 45%,#23558b,#0b1932 68%);border:1px solid #55caff33;border-radius:22px;overflow:hidden}
+.game-visual b{color:#8bdfff;text-shadow:0 0 30px #4bbfff66}
+.visual-pc,.visual-mobile,.visual-story{background-image:radial-gradient(circle at 70% 25%,#2e83d955,transparent 38%),linear-gradient(145deg,#102d51,#081329)}
+.lab-card{background:linear-gradient(145deg,#10213b,#091326);border-color:var(--line);border-radius:20px;transition:transform .35s var(--ease),border-color .3s,box-shadow .3s}
+.lab-card:hover{transform:translateY(-6px);border-color:#56caff88;box-shadow:0 18px 50px #1678d522}
+.lab-icon{color:#65d6ff;text-shadow:0 0 28px #3caaff66}
+.lab-tags{color:#86b6df}
+.origin-badge{background:radial-gradient(circle,#174276,#09152b 70%);border-color:#53caff44}
+.origin-badge img{filter:drop-shadow(0 0 20px #4acaff88)}
+.value-grid article,.spec-grid>div{padding:24px;background:linear-gradient(145deg,#10213b,#091326);border-color:var(--line)}
+.value-grid article>span,.spec-grid b,.timeline-id,.timeline article>div>span{color:#64d4ff}
+.lead-card{background:linear-gradient(120deg,#0c1d37,#17143b);border-color:#31577f}
+.lead-monogram{color:#63d8ff;text-shadow:0 0 36px #398fff66}
+.notice-panel{background:#0c1c34;border-color:#31577f}
+.notice-panel>span{color:#63d8ff}
+.contact-layout{align-items:start}
+.contact-form{background:linear-gradient(145deg,#10213b,#091326);border-color:var(--line);border-radius:20px}
+.contact-form label,.contact-form small{color:#a9bed7}
+.contact-form input,.contact-form textarea,.contact-form select{background:#071226;color:#f4f8ff;border:1px solid #29476a;border-radius:10px}
+.contact-form input:focus,.contact-form textarea:focus,.contact-form select:focus{outline:2px solid #4bcaff66;border-color:#55caff}
+.contact-channels a{color:#e8f4ff}
+.contact-channels a:hover{border-color:#56caff}
+.timeline article:before{background:#28608e}
+.timeline article>b{color:#62d6ff}
+.timeline article>div{border-color:var(--line)}
+.timeline article h2{color:#f2f7ff}
+.press-type,.press-logo{background:#0b1930;border:1px solid var(--line);border-radius:18px}
+.press-logo img{filter:drop-shadow(0 0 16px #49bfff55)}
+.legal-content{color:#c5d1e2}
+.legal-content h2,.legal-content h3{color:#f4f8ff}
+.legal-index{color:#6ed8ff}
+.swatch{overflow:hidden}
+.swatch b,.type-sample strong{color:#66d5ff}
+.site-footer{background:linear-gradient(180deg,#071226,#030812);border-top:1px solid #28476a}
+.footer-bottom{border-color:var(--line);color:#879db9}
+.footer-bottom a:hover,.footer-up:hover{color:#63d8ff}
+.error-page{background:radial-gradient(ellipse at 50% 30%,#153d6a66,transparent 55%)}
+.error-page h1 em{color:#61d4ff}
+.pillar-card,.game-visual,.lab-card,.channel,.timeline article,.legal-card,.press-card,.value-grid article,.spec-grid>div,.contact-form{box-shadow:0 16px 48px #0003}
+.pillar-card:hover,.game-visual:hover{border-color:#5bcaff;box-shadow:0 20px 60px #168bff22}
+::selection{background:#2b80bd;color:#fff}
+@media(max-width:680px){.mobile-menu{background:rgba(4,10,23,.98)}.page-hero{background-position:center}.contact-form{padding:22px}.value-grid article,.spec-grid>div{padding:18px}}
