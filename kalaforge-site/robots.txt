@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-# Update Sitemap URL to your active Pages URL
-Sitemap: https://kalaforge.com/sitemap.xml

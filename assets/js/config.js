@@ -4,7 +4,7 @@ window.STUDIO_CONFIG = {
   year: 2027,
   founderName: "Kalaforge Studio Lead",
   email: "",
-  githubUrl: "",
+  githubUrl: "https://github.com/hymivel-max/kalaforge-interactive",
   youtubeUrl: "",
   instagramUrl: "",
   discordUrl: "",
